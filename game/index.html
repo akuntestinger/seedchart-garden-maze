@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seedchart Garden — the maze that blooms as you walk</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="stage" aria-label="Seedchart Garden maze game">
+  <canvas id="garden" width="1280" height="800"
+    aria-label="Maze garden. Move with WASD or arrow keys, click explored paths to walk, Space plants a seed marker."></canvas>
+  <div class="controls">
+    <button id="btn-restart" type="button">Restart (R)</button>
+    <button id="btn-plant" type="button">Plant (Space)</button>
+    <button id="btn-next" type="button" hidden>Next Level</button>
+  </div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
